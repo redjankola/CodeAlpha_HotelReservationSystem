@@ -1,0 +1,36 @@
+.root {
+    -fx-background-color: #1e293b;
+    -fx-font-family: "Segoe UI";
+}
+
+.title-label {
+    -fx-font-size: 24px;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.button {
+    -fx-background-color: #2563eb;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-background-radius: 10;
+    -fx-padding: 10 15;
+}
+
+.button:hover {
+    -fx-background-color: #1d4ed8;
+}
+
+.text-field,
+.combo-box,
+.spinner {
+    -fx-background-radius: 8;
+}
+
+.label {
+    -fx-text-fill: white;
+}
+
+.table-view {
+    -fx-background-color: white;
+}
