@@ -1,4 +1,4 @@
-# 🏨 Hotel Reservation System (JavaFX + Maven)
+# 🏨 Hotel Reservation System 
 
 A modern desktop **Hotel Reservation System** built using **JavaFX**, **Maven**, and **Object-Oriented Programming (OOP)**.  
 The system allows users to book, manage, and cancel hotel reservations with file-based persistence and a professional GUI.
